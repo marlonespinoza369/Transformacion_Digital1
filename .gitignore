@@ -1,3 +1,146 @@
+from typing import Iterable
+
+def calcular_promedio(numeros: Iterable[float]) -> float:
+    """
+    Calcula el promedio aritmético de una lista de números.
+
+    Args:
+        numeros (Iterable[float]): Secuencia de valores numéricos.
+            No debe estar vacía.
+
+    Returns:
+        float: Promedio aritmético de los valores.
+
+    Raises:
+        ValueError: Si la secuencia está vacía.
+        TypeError: Si algún elemento no es numérico.
+
+    Examples:
+        >>> calcular_promedio([10, 20, 30])
+        20.0
+    """
+    lista = list(numeros)
+
+    if not lista:
+        raise ValueError("La lista no puede estar vacía.")
+
+    if not all(isinstance(n, (int, float)) for n in lista):
+        raise TypeError("Todos los elementos deben ser numéricos.")
+
+    return sum(lista) / len(lista)
+
+
+if __name__ == "__main__":
+    # Ejemplo
+    print(calcular_promedio([4, 8, 15, 16, 23, 42]))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
