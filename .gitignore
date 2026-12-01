@@ -31,7 +31,7 @@ def calcular_promedio(numeros: Iterable[float]) -> float:
 
 
 if __name__ == "__main__":
-    # Ejemplo
+    # Ejemplo 
     print(calcular_promedio([4, 8, 15, 16, 23, 42]))
 
 
